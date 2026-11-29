@@ -22,13 +22,15 @@
 
 🧠 **[The AI Scientist job, in 10 real-world scenarios (PDF)](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pdf)** · [PowerPoint](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pptx) · [LaTeX source](ai-scientist-job/source/AlgoProfessor_AI_Scientist_2026.tex) — what AI Scientists actually do, day to day
 
-🎥 **[Sunday 1 live coding session (YouTube)](https://www.youtube.com/watch?v=orAa60Yb-b0)** · [All announcements](announcements/)
+🎥 **[Live session recordings](#-live-session-recordings)** — watch every Sunday on YouTube · [All announcements](announcements/)
 
 </div>
 
 ---
 
 ## Contents
+🎥 [Live session recordings](#-live-session-recordings)
+
 0. [Sunday-by-Sunday course materials](#-sunday-by-sunday-course-materials)
 1. [Course at a glance](#1-course-at-a-glance)
 2. [Programme fee](#2-programme-fee)
@@ -84,6 +86,17 @@ Same structure at every campus, in local time.
 
 **Before Sunday 1:** Python basics (a 4-hour primer is sent on enrolment), a laptop with 16 GB RAM recommended, and GitHub, Hugging Face and Kaggle accounts. Tool stack: Python 3.11+, VS Code, Jupyter, Git, Docker.
 
+## 🎥 Live session recordings
+
+Every Sunday is recorded and published on the **DrSSN AIML** YouTube channel. Watch along with the notes, slides and notebook for that Sunday.
+
+| Date | Sunday | Recording | Watch |
+|---|---|---|---|
+| 29 Nov 2026 | 🟢 1 · [Data & ML Foundations](sunday-01-data-ml/) | Live code session | [▶️ YouTube](https://www.youtube.com/watch?v=orAa60Yb-b0) |
+| 29 Nov 2026 | 🟢 1 · [Data & ML Foundations](sunday-01-data-ml/) | Classroom session | [▶️ YouTube](https://www.youtube.com/watch?v=kdfLfYdNkvY&t=25s) |
+
+---
+
 ## 📚 Sunday-by-Sunday course materials
 
 Every Sunday has **student notes**, **Beamer slides** (PDF + LaTeX source) and a **Jupyter notebook that has already been run**, so you can read the real outputs before running it yourself.
@@ -94,7 +107,7 @@ Every Sunday has **student notes**, **Beamer slides** (PDF + LaTeX source) and a
 
 | Sunday | Topic | Notes | Slides | Notebook | Project | Mon–Sat homework | Live recording |
 |---|---|---|---|---|---|---|---|
-| 🟢 1 | [Data & ML Foundations](sunday-01-data-ml/) | [PDF](sunday-01-data-ml/notes/S01_Notes.pdf) · [tex](sunday-01-data-ml/notes/S01_Notes.tex) | [PDF](sunday-01-data-ml/slides/S01_Slides.pdf) · [tex](sunday-01-data-ml/slides/S01_Slides.tex) | [ipynb](sunday-01-data-ml/notebooks/S01_Data_ML_Foundations.ipynb) · [Colab](https://colab.research.google.com/github/drssnaiml1-cell/algoprofessor-ai-scientist/blob/main/sunday-01-data-ml/notebooks/S01_Data_ML_Foundations.ipynb) | P1 Churn Intelligence | [HOMEWORK.md](sunday-01-data-ml/HOMEWORK.md) | [▶️ Watch](https://www.youtube.com/watch?v=orAa60Yb-b0) |
+| 🟢 1 | [Data & ML Foundations](sunday-01-data-ml/) | [PDF](sunday-01-data-ml/notes/S01_Notes.pdf) · [tex](sunday-01-data-ml/notes/S01_Notes.tex) | [PDF](sunday-01-data-ml/slides/S01_Slides.pdf) · [tex](sunday-01-data-ml/slides/S01_Slides.tex) | [ipynb](sunday-01-data-ml/notebooks/S01_Data_ML_Foundations.ipynb) · [Colab](https://colab.research.google.com/github/drssnaiml1-cell/algoprofessor-ai-scientist/blob/main/sunday-01-data-ml/notebooks/S01_Data_ML_Foundations.ipynb) | P1 Churn Intelligence | [HOMEWORK.md](sunday-01-data-ml/HOMEWORK.md) | [▶️ Live code](https://www.youtube.com/watch?v=orAa60Yb-b0) · [▶️ Session](https://www.youtube.com/watch?v=kdfLfYdNkvY&t=25s) |
 | 🔴 2 | [Deep Learning with PyTorch](sunday-02-deep-learning/) | [PDF](sunday-02-deep-learning/notes/S02_Notes.pdf) · [tex](sunday-02-deep-learning/notes/S02_Notes.tex) | [PDF](sunday-02-deep-learning/slides/S02_Slides.pdf) · [tex](sunday-02-deep-learning/slides/S02_Slides.tex) | [ipynb](sunday-02-deep-learning/notebooks/S02_Deep_Learning_PyTorch.ipynb) · [Colab](https://colab.research.google.com/github/drssnaiml1-cell/algoprofessor-ai-scientist/blob/main/sunday-02-deep-learning/notebooks/S02_Deep_Learning_PyTorch.ipynb) | P2 LeafDoctor | [HOMEWORK.md](sunday-02-deep-learning/HOMEWORK.md) | Coming soon |
 | 🟣 3 | [Transformers & LLM Engineering](sunday-03-transformers-llm/) | [PDF](sunday-03-transformers-llm/notes/S03_Notes.pdf) · [tex](sunday-03-transformers-llm/notes/S03_Notes.tex) | [PDF](sunday-03-transformers-llm/slides/S03_Slides.pdf) · [tex](sunday-03-transformers-llm/slides/S03_Slides.tex) | [ipynb](sunday-03-transformers-llm/notebooks/S03_Transformers_LLM_Engineering.ipynb) · [Colab](https://colab.research.google.com/github/drssnaiml1-cell/algoprofessor-ai-scientist/blob/main/sunday-03-transformers-llm/notebooks/S03_Transformers_LLM_Engineering.ipynb) | P3 MiniLLM | [HOMEWORK.md](sunday-03-transformers-llm/HOMEWORK.md) | Coming soon |
 | 🟩 4 | [Embeddings, Retrieval & RAG](sunday-04-retrieval-rag/) | [PDF](sunday-04-retrieval-rag/notes/S04_Notes.pdf) · [tex](sunday-04-retrieval-rag/notes/S04_Notes.tex) | [PDF](sunday-04-retrieval-rag/slides/S04_Slides.pdf) · [tex](sunday-04-retrieval-rag/slides/S04_Slides.tex) | [ipynb](sunday-04-retrieval-rag/notebooks/S04_Retrieval_RAG.ipynb) · [Colab](https://colab.research.google.com/github/drssnaiml1-cell/algoprofessor-ai-scientist/blob/main/sunday-04-retrieval-rag/notebooks/S04_Retrieval_RAG.ipynb) | P4 PolicyGPT | [HOMEWORK.md](sunday-04-retrieval-rag/HOMEWORK.md) | Coming soon |

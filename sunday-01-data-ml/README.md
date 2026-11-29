@@ -13,7 +13,8 @@
 | 🖥️ Slides | [`slides/S01_Slides.pdf`](slides/S01_Slides.pdf) · [Beamer source](slides/S01_Slides.tex) | PDF + Beamer |
 | 💻 Notebook (with outputs) | [`notebooks/S01_Data_ML_Foundations.ipynb`](notebooks/S01_Data_ML_Foundations.ipynb) · [Open in Colab](https://colab.research.google.com/github/drssnaiml1-cell/algoprofessor-ai-scientist/blob/main/sunday-01-data-ml/notebooks/S01_Data_ML_Foundations.ipynb) | Jupyter |
 | 📊 Figures | [`figures/`](figures/) | PNG |
-| 🎥 Live coding session (recording) | [Watch on YouTube](https://www.youtube.com/watch?v=orAa60Yb-b0) | Video |
+| 🎥 Live code session (recording, 29 Nov 2026) | [Watch on YouTube](https://www.youtube.com/watch?v=orAa60Yb-b0) | Video |
+| 🎥 Classroom session (recording, 29 Nov 2026) | [Watch on YouTube](https://www.youtube.com/watch?v=kdfLfYdNkvY&t=25s) | Video |
 
 **Datasets used:** UCI Adult Income, California Housing, IBM Telco Customer Churn — downloaded automatically into `data/` the first time you run the notebook.
 
