@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "title": "The AI Scientist",
+    "subtitle": "What the job really is, in 10 real-world scenarios",
+    "tagline": "AlgoProfessor AI Scientist · Sunday Programme 2026",
+    "author": "Dr S Satyanarayana Ph.D., PDF(AI), FARSC",
+    "role": "Founder & CEO, AlgoProfessor AI R&D Solutions",
+    "footer": "AlgoProfessor · The AI Scientist Job 2026",
+    "date": "November 2026"
+  },
+  "slides": [
+    {"type": "title"},
+
+    {"type": "agenda", "title": "What this deck covers", "items": [
+      ["01", "The AI Scientist job", "Definition, work streams, workflow, deliverables", "FaBrain"],
+      ["02", "Ten real-world scenarios", "The same job across ten industries", "FaEarthAsia"],
+      ["03", "How the work runs", "Daily, weekly and research rhythm", "FaClock"],
+      ["04", "How the job is judged", "KPIs and a sample job description", "FaGaugeHigh"],
+      ["05", "At the top companies", "Trillion-dollar firms and AI unicorns", "FaBuildingColumns"],
+      ["06", "Skills and growth", "Toolkit and career ladder", "FaGraduationCap"]
+    ]},
+
+    {"type": "section", "num": "01", "title": "The AI Scientist job", "sub": "What the role is, and what it produces", "icon": "FaBrain"},
+
+    {"type": "definition", "title": "Definition: AI Scientist (2026)",
+     "quote": "An AI Scientist turns an open problem into a tested, deployable AI system: forming hypotheses, building and training models and agents, measuring them with rigorous evaluations, and shipping them responsibly into products.",
+     "pillars": [
+       ["Ask", "Frames the business or research question as a measurable hypothesis", "FaCircleQuestion"],
+       ["Build", "Designs data, models, LLM pipelines and multi-agent systems", "FaHammer"],
+       ["Prove", "Runs ablations, evaluations and error analysis, not demos", "FaFlask"],
+       ["Ship", "Deploys, monitors and governs the system for safety and fairness", "FaRocket"]
+     ]},
+
+    {"type": "grid", "title": "Eight work streams of the job", "cols": 4, "cards": [
+      ["Problem framing", "Turn a vague ask into a hypothesis, a metric and a baseline", "FaBullseye"],
+      ["Data science", "Audit, label, clean and version data; find leakage", "FaDatabase"],
+      ["Model R&D", "Train, fine-tune and compare models; invent methods", "FaMicrochip"],
+      ["Evaluation", "Test sets, metrics, ablations and failure analysis", "FaMagnifyingGlassChart"],
+      ["LLMs & agents", "RAG, tool-using agents, prompts and guardrails", "FaRobot"],
+      ["Deployment", "Hand off to engineering; watch drift and cost", "FaServer"],
+      ["Responsible AI", "Fairness, privacy, safety and red-teaming", "FaScaleBalanced"],
+      ["Communicate", "Papers, patents, memos and mentoring", "FaComments"]
+    ]},
+
+    {"type": "flow", "title": "End-to-end workflow of one project",
+     "intro": "Every project, in every industry, moves through the same six stages",
+     "steps": [
+       ["Frame", "Hypothesis, success metric and baseline", "FaBullseye"],
+       ["Data", "Collect, audit, split by time or site", "FaDatabase"],
+       ["Build", "Baseline first, then the new method", "FaGears"],
+       ["Evaluate", "Ablations, subgroups, error analysis", "FaMagnifyingGlassChart"],
+       ["Ship", "Model card, API, shadow test, A/B", "FaRocket"],
+       ["Monitor", "Drift, cost, incidents; retrain", "FaGaugeHigh"]
+     ],
+     "outcome": "Rule of the job: no result counts until it beats a fair baseline on data the model has never seen"},
+
+    {"type": "cards", "title": "What an AI Scientist actually delivers", "cards": [
+      ["Experiment report", "What worked, what failed and why", "Research team", "Weekly", "FaFileLines"],
+      ["Evaluation suite", "Fixed test sets and metrics for every model", "Whole AI team", "Per project", "FaClipboardCheck"],
+      ["Model + model card", "Trained model with limits and intended use", "Engineering, risk", "Per release", "FaCube"],
+      ["Decision memo", "Build vs buy vs fine-tune, with cost and ROI", "Leadership", "Per decision", "FaFileSignature"],
+      ["Paper or patent", "Publishes and protects the new method", "Community, legal", "Quarterly", "FaScroll"]
+    ]},
+
+    {"type": "roles", "title": "How the AI Scientist differs from nearby roles", "roles": [
+      ["Data Scientist", "What happened and why?", "Analyses, dashboards, models", "Business insight", "FaChartPie"],
+      ["ML Engineer", "How do we run it at scale?", "Pipelines, serving, MLOps", "Latency, uptime, cost", "FaServer"],
+      ["AI Engineer", "How do we build with LLMs?", "LLM apps, RAG, agents", "Product adoption", "FaCode"],
+      ["AI Scientist", "What new method works, and can we prove it?", "Novel models, evals, papers, deployed systems", "Benchmarks + real-world impact", "FaBrain"]
+    ]},
+
+    {"type": "section", "num": "02", "title": "Ten real-world scenarios", "sub": "The same job, applied in ten industries", "icon": "FaEarthAsia"},
+
+    {"type": "scenario", "num": "1", "domain": "Healthcare", "icon": "FaHospital", "title": "Screening diabetic retinopathy in rural clinics",
+     "pipe": [["FaCamera", "Retina photo"], ["FaBrain", "Vision model grades DR"], ["FaTriangleExclamation", "Refer or reassure"], ["FaUserDoctor", "Doctor time saved"]],
+     "situation": "An eye-hospital chain photographs 2,000 retinas a day in 200 rural clinics, but only a few ophthalmologists can read them.",
+     "tools": "PyTorch · ViT · Grad-CAM · ONNX",
+     "actions": [
+       "Audit image quality; re-label a sample with three graders",
+       "Train a CNN baseline, then a vision transformer",
+       "Set the referral threshold for very high sensitivity",
+       "Test on cameras and clinics the model never saw",
+       "Write the clinical validation report"
+     ],
+     "deliverables": ["Validated model + model card", "Offline clinic app", "Validation report"],
+     "measures": ["Sensitivity for referable DR", "Per-camera specificity", "Doctor hours saved"]},
+
+    {"type": "scenario", "num": "2", "domain": "Banking & Fintech", "icon": "FaBuildingColumns", "title": "Stopping UPI fraud in real time",
+     "pipe": [["FaMoneyBillTransfer", "Payment request"], ["FaCircleNodes", "Graph model scores risk"], ["FaShieldHalved", "Allow, verify or block"], ["FaCoins", "Fraud loss avoided"]],
+     "situation": "A payments bank sees new fraud rings its rules miss, while the same rules block thousands of genuine customers.",
+     "tools": "XGBoost · Graph neural nets · Kafka · SHAP",
+     "actions": [
+       "Build a graph of accounts, devices and merchants",
+       "Engineer velocity and graph features; split by time",
+       "Train a GNN + gradient-boosting ensemble",
+       "Set threshold by fraud cost vs customer friction",
+       "Shadow-deploy, A/B test, add reason codes"
+     ],
+     "deliverables": ["Real-time scoring service", "Reason codes per decision", "Model-risk report"],
+     "measures": ["Fraud loss avoided", "False-positive rate", "Scoring latency"]},
+
+    {"type": "scenario", "num": "3", "domain": "Retail & E-commerce", "icon": "FaCartShopping", "title": "A shopping agent that speaks Indian languages",
+     "pipe": [["FaLanguage", "Question in Hindi / Telugu"], ["FaRobot", "RAG agent with tools"], ["FaCartShopping", "Cited answer + cart"], ["FaChartLine", "Higher conversion"]],
+     "situation": "An e-commerce platform wants an assistant that answers product questions in Hindi, Telugu and Marathi without inventing prices.",
+     "tools": "Multilingual embeddings · RAG · LangGraph · RAGAS",
+     "actions": [
+       "Build a 1,000-question test set from real queries",
+       "RAG over the live catalogue, multilingual embeddings",
+       "Agent tools: search, compare, stock, add to cart",
+       "Grade accuracy, language quality, hallucination",
+       "Red-team wrong prices and prompt injection"
+     ],
+     "deliverables": ["Agent with tool definitions", "Multilingual test set", "Guardrail rules"],
+     "measures": ["Task success rate", "Hallucination rate", "Chat conversion"]},
+
+    {"type": "scenario", "num": "4", "domain": "Manufacturing 4.0", "icon": "FaIndustry", "title": "Catching defects on a bearing production line",
+     "pipe": [["FaCamera", "Line camera image"], ["FaMicrochip", "Edge model finds cracks"], ["FaTriangleExclamation", "Reject the part"], ["FaCheckDouble", "Fewer recalls"]],
+     "situation": "A bearing plant inspects parts by eye; tiny cracks reach customers and cause costly recalls.",
+     "tools": "Anomaly detection · YOLO · Edge GPUs · MLflow",
+     "actions": [
+       "Collect images at real lighting and line speed",
+       "Start with anomaly detection: defects are rare",
+       "Add a detector for known defect types",
+       "Optimise for line speed on an edge GPU",
+       "Run a 4-week trial against human inspectors"
+     ],
+     "deliverables": ["Edge inspection model", "Defect image library", "Trial report"],
+     "measures": ["Defect escape rate", "False rejects per shift", "Time per part"]},
+
+    {"type": "scenario", "num": "5", "domain": "Agriculture", "icon": "FaSeedling", "title": "LeafDoctor: crop-disease diagnosis offline",
+     "pipe": [["FaMobileScreen", "Farmer's phone photo"], ["FaBrain", "Offline mobile model"], ["FaLeaf", "Disease + advice"], ["FaTractor", "Crop loss reduced"]],
+     "situation": "Farmers in low-network villages need to know which disease is on a leaf, and what to do, from a basic phone.",
+     "tools": "MobileNet · Quantisation · TFLite · Active learning",
+     "actions": [
+       "Combine public datasets with farmers' field photos",
+       "Train a small model; quantise to run offline",
+       "Test across crops, seasons, phones and light",
+       "Answer 'unsure, ask an officer' when not confident",
+       "Learn from photos farmers send back"
+     ],
+     "deliverables": ["Offline phone model", "Field-test report", "Local-language advice"],
+     "measures": ["Field-photo accuracy", "Share of 'unsure'", "Crop loss reported"]},
+
+    {"type": "scenario", "num": "6", "domain": "Cybersecurity", "icon": "FaShieldHalved", "title": "Red-teaming an enterprise AI copilot",
+     "pipe": [["FaUserSecret", "Attack prompts"], ["FaRobot", "Copilot under test"], ["FaBug", "Leaks and jailbreaks found"], ["FaLock", "Safe launch"]],
+     "situation": "A company is launching an internal copilot with access to email and files; security fears data leaks.",
+     "tools": "Attack libraries · LLM judges · Log anomaly detection",
+     "actions": [
+       "Map what the copilot reads and which tools it calls",
+       "Write attacks: injection, exfiltration, jailbreaks",
+       "Measure attack success before and after defences",
+       "Detect anomalies in agent action logs",
+       "Brief the CISO with evidence, not opinions"
+     ],
+     "deliverables": ["Red-team report", "Reusable attack suite", "Guardrail config"],
+     "measures": ["Attack success rate", "Detection time", "Leaks found pre-launch"]},
+
+    {"type": "scenario", "num": "7", "domain": "Energy & Climate", "icon": "FaBolt", "title": "Forecasting grid load and saving compute energy",
+     "pipe": [["FaTemperatureHalf", "Meter + weather data"], ["FaChartLine", "Forecast with ranges"], ["FaClock", "Shift AI jobs to cheap hours"], ["FaPlug", "kWh and cost saved"]],
+     "situation": "A power utility must forecast hourly demand; its own AI data pipelines also run when power is most costly.",
+     "tools": "Temporal Fusion Transformer · Weather data · Schedulers",
+     "actions": [
+       "Join smart-meter, weather and holiday data",
+       "Benchmark statistical, GBM and transformer models",
+       "Give probability ranges, not single numbers",
+       "Move heavy AI jobs to low-carbon, low-price hours",
+       "Report kWh and rupees saved every month"
+     ],
+     "deliverables": ["Hourly forecast + uncertainty", "Energy-aware scheduler", "Savings report"],
+     "measures": ["Forecast error (MAPE)", "kWh and cost saved", "Carbon per run"]},
+
+    {"type": "scenario", "num": "8", "domain": "Drug Discovery", "icon": "FaPills", "title": "Ranking molecules for a new drug target",
+     "pipe": [["FaAtom", "Millions of molecules"], ["FaCircleNodes", "Graph model predicts binding"], ["FaVials", "Top 200 to the lab"], ["FaMedal", "Faster lead compound"]],
+     "situation": "A pharma team can test only 200 molecules a month in the lab and needs the best candidates from millions.",
+     "tools": "GNNs · Protein structure models · Bayesian optimisation",
+     "actions": [
+       "Curate past assay results; remove duplicates",
+       "Predict binding and toxicity with graph models",
+       "Generate candidates; filter by ease of synthesis",
+       "Pick each lab batch with Bayesian optimisation",
+       "Retrain after every lab round"
+     ],
+     "deliverables": ["Monthly ranked list", "Uncertainty per molecule", "Patent-ready notes"],
+     "measures": ["Lab hit rate", "Cycles to a lead", "Cost per hit"]},
+
+    {"type": "scenario", "num": "9", "domain": "Frontier AI Lab", "icon": "FaMicrochip", "title": "Improving a reasoning model at a big-tech lab",
+     "pipe": [["FaCalculator", "Hard maths & code tasks"], ["FaGears", "RL on verifiable rewards"], ["FaBrain", "Better reasoning model"], ["FaTrophy", "Ships in next release"]],
+     "situation": "A frontier lab's model fails on long multi-step maths and coding tasks that customers care about.",
+     "tools": "JAX/PyTorch · RL from verifiable rewards · GPU/TPU clusters",
+     "actions": [
+       "Build a held-out benchmark that cannot leak",
+       "Find where reasoning breaks: plan, tools, arithmetic",
+       "Train with reinforcement learning on verifiable rewards",
+       "Ablate data mix, reward design and model size",
+       "Publish the method; hand it to production"
+     ],
+     "deliverables": ["New training recipe", "Benchmark", "Research paper"],
+     "measures": ["Benchmark accuracy", "Compute per point gained", "Adoption in release"]},
+
+    {"type": "scenario", "num": "10", "domain": "Enterprise / HR", "icon": "FaUserTie", "title": "PolicyGPT: policy answers without hallucination",
+     "pipe": [["FaComments", "Employee question"], ["FaMagnifyingGlass", "Hybrid search + re-rank"], ["FaFileCircleCheck", "Answer with citation"], ["FaHeadset", "Fewer HR tickets"]],
+     "situation": "A 20,000-employee company gets the same HR and travel-policy questions every day; a pilot chatbot made up rules.",
+     "tools": "Hybrid search · Re-rankers · Citations · Langfuse",
+     "actions": [
+       "Chunk policies by section; keep version dates",
+       "Hybrid search plus a re-ranker for retrieval",
+       "Force a cited answer, or 'I don't know'",
+       "Build a 500-question test set with HR experts",
+       "Track faithfulness and escalations live"
+     ],
+     "deliverables": ["Cited-answer assistant", "Expert-graded test set", "Quality dashboard"],
+     "measures": ["Faithfulness score", "Tickets deflected", "Escalation accuracy"]},
+
+    {"type": "section", "num": "03", "title": "How the work runs", "sub": "Daily, weekly and research rhythm", "icon": "FaClock"},
+
+    {"type": "day", "title": "A day in the life", "slots": [
+      ["09:00", "Check overnight training runs and eval dashboards", "FaGaugeHigh"],
+      ["10:00", "Stand-up with research engineers and product", "FaUsers"],
+      ["10:30", "Deep work: error analysis on failed cases", "FaMagnifyingGlassChart"],
+      ["13:00", "Paper reading: two new arXiv papers", "FaBookOpen"],
+      ["14:00", "Design the next ablation; launch GPU jobs", "FaMicrochip"],
+      ["16:00", "Review a teammate's experiment and code", "FaCodeBranch"],
+      ["17:00", "Write up findings for the weekly memo", "FaPenNib"]
+    ]},
+
+    {"type": "week", "title": "A typical week", "days": [
+      ["Mon", "Plan", "Pick hypotheses and experiments", "Experiment plan", "FaListCheck"],
+      ["Tue", "Build", "Data fixes, training runs, new code", "Runs launched", "FaGears"],
+      ["Wed", "Evaluate", "Results, ablations, error analysis", "Results table", "FaMagnifyingGlassChart"],
+      ["Thu", "Collaborate", "Reviews with engineering and experts", "Ship / stop decisions", "FaHandshake"],
+      ["Fri", "Write", "Memo, paper section, reading group", "Weekly research memo", "FaPenNib"]
+    ]},
+
+    {"type": "cycle", "title": "The digging work: how results are really earned", "steps": [
+      ["Read", "Survey 20+ papers; find the open gap", "FaBookOpen"],
+      ["Hypothesise", "State a claim that could be proved wrong", "FaLightbulb"],
+      ["Baseline", "Reproduce the strongest known method", "FaLayerGroup"],
+      ["Ablate", "Change one thing at a time; fix seeds", "FaFlask"],
+      ["Break it", "Hunt failure cases, leakage and bias", "FaBug"],
+      ["Write", "Turn evidence into paper, patent or memo", "FaPenNib"]
+    ]},
+
+    {"type": "section", "num": "04", "title": "How the job is judged", "sub": "KPIs and a sample job description", "icon": "FaGaugeHigh"},
+
+    {"type": "grid", "title": "How an AI Scientist is measured", "cols": 3, "cards": [
+      ["Model quality", "Gains over a fair baseline on unseen data, with confidence intervals", "FaChartLine"],
+      ["Business impact", "Money saved or earned, hours saved, risk reduced", "FaCoins"],
+      ["Speed of learning", "Experiments per week; time from idea to answer", "FaGaugeHigh"],
+      ["Reliability", "Drift caught early, few incidents, reproducible results", "FaCheckDouble"],
+      ["Responsibility", "Fairness gaps, safety tests passed, privacy kept", "FaScaleBalanced"],
+      ["Influence", "Papers, patents, reused tools, people mentored", "FaMedal"]
+    ]},
+
+    {"type": "jd", "title": "Sample job description: AI Scientist",
+     "cols": [
+       ["Responsibilities", [
+         "Identify research questions tied to product goals",
+         "Design and run experiments and evaluations",
+         "Train and fine-tune models, LLMs and agents",
+         "Build metrics, datasets and tooling",
+         "Present results to technical and business teams"
+       ], "FaListCheck"],
+       ["Required", [
+         "M.Tech/Ph.D. or research track record",
+         "Strong Python; PyTorch or JAX",
+         "Statistics, ML theory, experiment design",
+         "Experience with transformers and LLMs",
+         "Clear written and verbal communication"
+       ], "FaUserCheck"],
+       ["Preferred", [
+         "Papers at NeurIPS, ICML or IEEE venues",
+         "Agentic RL, RAG or multimodal work",
+         "Distributed training on GPUs / TPUs",
+         "Responsible-AI or safety experience",
+         "Open-source contributions"
+       ], "FaMedal"]
+     ]},
+
+    {"type": "section", "num": "05", "title": "At the top companies", "sub": "What AI Scientists work on at the largest firms", "icon": "FaBuildingColumns"},
+
+    {"type": "rowcards", "title": "AI Scientist work at trillion-dollar companies",
+     "head": ["Company", "Type of AI Scientist work", "Example focus"],
+     "rows": [
+       ["NVIDIA", "Systems & generative research", "Efficient training, robotics simulation, world models", "FaMicrochip"],
+       ["Apple", "On-device, privacy-preserving AI", "Small multimodal models, federated learning", "FaMobileScreen"],
+       ["Alphabet (Google DeepMind)", "Frontier & scientific research", "Gemini, agentic RL, robotics, AI for science", "FaAtom"],
+       ["Microsoft", "Applied research for copilots", "LLM reasoning, evaluation, Azure AI", "FaWindowRestore"],
+       ["Amazon", "Applied science at scale", "Recommendation, Alexa, AWS foundation models", "FaBoxOpen"],
+       ["Meta", "Open models, superintelligence labs", "Llama family, vision, recommendation", "FaUsers"],
+       ["TSMC · Samsung", "AI for semiconductors", "Yield prediction, chip-design optimisation", "FaIndustry"]
+     ],
+     "note": "About 16 public companies were worth $1 trillion or more in late 2026."},
+
+    {"type": "grid", "title": "AI Scientist roles at leading AI unicorns", "cols": 3, "cards": [
+      ["OpenAI · Anthropic", "Pre-training, reasoning, alignment and interpretability", "FaBrain"],
+      ["xAI · SSI", "Large-scale training and frontier research bets", "FaRocket"],
+      ["Databricks", "Enterprise data + model research, agent evaluation", "FaDatabase"],
+      ["Scale AI", "Data quality, RLHF pipelines, evaluation science", "FaClipboardCheck"],
+      ["Anysphere (Cursor)", "Code models, agentic software engineering", "FaCode"],
+      ["Skild AI · Waymo", "Robot foundation models, driving perception", "FaCarSide"]
+     ],
+     "note": "Dealroom tracked 232 AI unicorns worth $6.9 trillion combined (July 2026)."},
+
+    {"type": "section", "num": "06", "title": "Skills and growth", "sub": "The toolkit and the ladder", "icon": "FaGraduationCap"},
+
+    {"type": "grid", "title": "The AI Scientist's toolkit", "cols": 3, "cards": [
+      ["Classical ML", "scikit-learn · XGBoost · LightGBM · Optuna · SHAP", "FaChartPie"],
+      ["Deep Learning", "PyTorch · JAX · Hugging Face · LoRA / QLoRA", "FaBrain"],
+      ["LLM Serving", "vLLM · Ollama · FastAPI", "FaServer"],
+      ["Retrieval & RAG", "FAISS · Chroma · re-rankers · RAGAS", "FaMagnifyingGlass"],
+      ["Agents", "LangGraph · Model Context Protocol (MCP)", "FaRobot"],
+      ["MLOps & Trust", "MLflow · Docker · Evidently · Fairlearn · Langfuse", "FaShieldHalved"]
+    ]},
+
+    {"type": "ladder", "title": "AI Scientist career ladder", "rungs": [
+      ["AI Research Intern", "Reproduce papers, clean data", "FaUserGraduate"],
+      ["AI Scientist I", "Own experiments under guidance", "FaFlask"],
+      ["Senior AI Scientist", "Own a research direction", "FaMicroscope"],
+      ["Staff / Principal", "Set strategy across teams", "FaSitemap"],
+      ["Research Director", "Lead a lab; publish, patent", "FaChalkboardUser"],
+      ["Chief AI Scientist", "Company-wide AI vision", "FaCrown"]
+    ]},
+
+    {"type": "closing", "title": "Train for this job in six Sundays",
+     "sub": "AlgoProfessor AI Scientist Programme · Hyderabad · Shirdi · USA · Canada",
+     "lines": [
+       "github.com/drssnaiml1-cell/algoprofessor-ai-scientist",
+       "cto@algoprofessor.com  ·  www.algoprofessor.com"
+     ]},
+
+    {"type": "sources", "title": "Sources", "items": [
+      "AlgoProfessor AI Scientist programme repository, GitHub (Nov 2026)",
+      "Google DeepMind research-scientist job postings (2026): responsibilities and requirements",
+      "Crypto Briefing (2026): 16 public companies above $1 trillion",
+      "Dealroom (July 2026): 232 AI unicorns, $6.9 trillion combined",
+      "Scenarios 1–10 are illustrative composites of typical AI Scientist projects, not client case studies",
+      "Icons: Font Awesome Free (CC BY 4.0) via react-icons"
+    ]}
+  ]
+}

@@ -20,6 +20,8 @@
 
 🎬 **[Course introduction deck (PDF, animated Beamer)](course-intro/AlgoProfessor_AI_Scientist_Course_Intro.pdf)** · [LaTeX source](course-intro/AlgoProfessor_AI_Scientist_Course_Intro.tex) — why this course matters, how it works, what you walk out with
 
+🧠 **[The AI Scientist job, in 10 real-world scenarios (PDF)](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pdf)** · [PowerPoint](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pptx) · [LaTeX source](ai-scientist-job/source/AlgoProfessor_AI_Scientist_2026.tex) — what AI Scientists actually do, day to day
+
 </div>
 
 ---
