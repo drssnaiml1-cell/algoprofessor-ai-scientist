@@ -6,6 +6,7 @@ A 34-slide deck on the AI Scientist role, built around 10 real-world job scenari
 - 📄 **[Slides (PDF)](AlgoProfessor_AI_Scientist_Job_2026.pdf)**
 - 📊 **[Slides (PowerPoint)](AlgoProfessor_AI_Scientist_Job_2026.pptx)**
 - 🧾 **[LaTeX source](source/AlgoProfessor_AI_Scientist_2026.tex)**
+- 🔬 **[Scenario notebooks](scenarios/)**: runnable code for the scenarios, starting with [Scenario 1 · Healthcare DR screening](scenarios/S1_Healthcare_DR_Screening.ipynb)
 
 ## What it covers
 1. **The AI Scientist job:** definition, eight work streams, the six-stage workflow, deliverables, and how the role differs from Data Scientist, ML Engineer and AI Engineer.

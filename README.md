@@ -22,6 +22,8 @@
 
 🧠 **AI Scientist Job Roles: what AI Scientists do, in 10 real-world scenarios** · [▶️ Video](https://www.youtube.com/watch?v=Rq41zXmrtfI) · [📄 PDF](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pdf) · [PowerPoint](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pptx) · [LaTeX source](ai-scientist-job/source/AlgoProfessor_AI_Scientist_2026.tex) — what AI Scientists actually do, day to day
 
+🔬 **[Scenario notebooks](ai-scientist-job/scenarios/)**: the job-role scenarios as runnable code · Scenario 1, Healthcare DR screening: [ipynb](ai-scientist-job/scenarios/S1_Healthcare_DR_Screening.ipynb) · [Colab](https://colab.research.google.com/github/drssnaiml1-cell/algoprofessor-ai-scientist/blob/main/ai-scientist-job/scenarios/S1_Healthcare_DR_Screening.ipynb)
+
 🎥 **[Live session recordings](#-live-session-recordings)** — watch every Sunday on YouTube · [All announcements](announcements/)
 
 </div>
