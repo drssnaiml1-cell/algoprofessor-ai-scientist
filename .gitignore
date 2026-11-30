@@ -14,3 +14,4 @@ data/
 *.snm
 *.vrb
 .ipynb_checkpoints/
+ai-scientist-job/scenarios/outputs/**/*.onnx

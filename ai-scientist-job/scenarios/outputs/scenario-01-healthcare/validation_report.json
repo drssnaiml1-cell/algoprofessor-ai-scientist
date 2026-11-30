@@ -1,0 +1,183 @@
+{
+  "project": {
+    "question": "Referable DR (grade>=2) from a single fundus photo: REFER vs REASSURE",
+    "primary_metric": "Sensitivity for referable DR at a validation-fixed threshold",
+    "target_sensitivity": 0.9,
+    "secondary_metrics": [
+      "Specificity (overall & per camera)",
+      "ROC-AUC",
+      "Quadratic weighted kappa (5-grade)",
+      "Doctor hours saved / day"
+    ],
+    "baselines": [
+      "Refer-everyone (trivial)",
+      "Logistic regression on colour + quality features"
+    ],
+    "candidates": [
+      "Compact CNN",
+      "Vision Transformer (from scratch)"
+    ],
+    "rule": "No result counts until it beats a fair baseline on data the model has never seen."
+  },
+  "selected_model": "ViT \u00b7 scratch",
+  "release_status": "DEMO / RESEARCH BUILD ONLY \u00b7 not for patient decisions",
+  "ship_gate": {
+    "Beats baseline (\u0394AUC CI > 0)": "False",
+    "Test sensitivity \u2265 0.9": "False",
+    "No leakage": true,
+    "Sensitivity \u2265 target on every camera": false
+  },
+  "test_results": {
+    "Refer-everyone": {
+      "AUC": 0.5,
+      "AP": 0.45,
+      "Sensitivity": 1.0,
+      "Specificity": 0.0,
+      "PPV": 0.45,
+      "NPV": 0.0,
+      "Referral rate": 1.0,
+      "Missed referable": 0.0,
+      "QWK (5 grades)": NaN,
+      "Threshold (from val)": NaN
+    },
+    "Baseline \u00b7 LogReg": {
+      "AUC": 0.7933,
+      "AP": 0.7311,
+      "Sensitivity": 0.8444,
+      "Specificity": 0.65,
+      "PPV": 0.6638,
+      "NPV": 0.8363,
+      "Referral rate": 0.5725,
+      "Missed referable": 28.0,
+      "QWK (5 grades)": NaN,
+      "Threshold (from val)": 0.4055
+    },
+    "CNN \u00b7 DRNet": {
+      "AUC": 0.7837,
+      "AP": 0.7006,
+      "Sensitivity": 0.8,
+      "Specificity": 0.6909,
+      "PPV": 0.6792,
+      "NPV": 0.8085,
+      "Referral rate": 0.53,
+      "Missed referable": 36.0,
+      "QWK (5 grades)": 0.4976,
+      "Threshold (from val)": 0.6001
+    },
+    "ViT \u00b7 scratch": {
+      "AUC": 0.7708,
+      "AP": 0.6625,
+      "Sensitivity": 0.7889,
+      "Specificity": 0.6909,
+      "PPV": 0.6762,
+      "NPV": 0.8,
+      "Referral rate": 0.525,
+      "Missed referable": 38.0,
+      "QWK (5 grades)": 0.5411,
+      "Threshold (from val)": 0.5876
+    }
+  },
+  "delta_auc_vs_baseline": {
+    "median": -0.021961671993601495,
+    "ci95": [
+      -0.05394236891888092,
+      0.006682198969527631
+    ]
+  },
+  "ablation_val_auc": {
+    "Full CNN": 0.853,
+    "\u2212 augmentation": 0.8465,
+    "\u2212 class weights": 0.8575
+  },
+  "per_camera": {
+    "A \u00b7 reference": {
+      "AUC": 0.7708,
+      "Sensitivity": 0.7889,
+      "Specificity": 0.6909,
+      "Referral rate": 0.525,
+      "Flagged ungradable": 0.0175
+    },
+    "B \u00b7 dark + warm sensor": {
+      "AUC": 0.7698,
+      "Sensitivity": 0.1389,
+      "Specificity": 0.95,
+      "Referral rate": 0.09,
+      "Flagged ungradable": 0.2925
+    },
+    "C \u00b7 soft lens, low contrast": {
+      "AUC": 0.7042,
+      "Sensitivity": 0.9389,
+      "Specificity": 0.3273,
+      "Referral rate": 0.7925,
+      "Flagged ungradable": 0.03
+    },
+    "D \u00b7 JPEG q=15 upload": {
+      "AUC": 0.7601,
+      "Sensitivity": 0.8056,
+      "Specificity": 0.65,
+      "Referral rate": 0.555,
+      "Flagged ungradable": 0.0175
+    }
+  },
+  "subgroups": [
+    {
+      "factor": "brightness",
+      "tertile": "low",
+      "n": "134",
+      "referable": "0.6791",
+      "AUC": "0.7319",
+      "Sensitivity": "0.8132",
+      "Specificity": "0.6047"
+    },
+    {
+      "factor": "brightness",
+      "tertile": "mid",
+      "n": "133",
+      "referable": "0.406",
+      "AUC": "0.805",
+      "Sensitivity": "0.9259",
+      "Specificity": "0.5949"
+    },
+    {
+      "factor": "brightness",
+      "tertile": "high",
+      "n": "133",
+      "referable": "0.2632",
+      "AUC": "0.7047",
+      "Sensitivity": "0.5143",
+      "Specificity": "0.8061"
+    },
+    {
+      "factor": "sharpness",
+      "tertile": "low",
+      "n": "134",
+      "referable": "0.5299",
+      "AUC": "0.7979",
+      "Sensitivity": "0.8028",
+      "Specificity": "0.7143"
+    },
+    {
+      "factor": "sharpness",
+      "tertile": "mid",
+      "n": "133",
+      "referable": "0.4511",
+      "AUC": "0.7909",
+      "Sensitivity": "0.8833",
+      "Specificity": "0.6164"
+    },
+    {
+      "factor": "sharpness",
+      "tertile": "high",
+      "n": "133",
+      "referable": "0.3684",
+      "AUC": "0.7345",
+      "Sensitivity": "0.6531",
+      "Specificity": "0.7381"
+    }
+  ],
+  "leakage_check": {
+    "test\u2192train": 0,
+    "val\u2192train": 0,
+    "test\u2192val": 0
+  }
+}

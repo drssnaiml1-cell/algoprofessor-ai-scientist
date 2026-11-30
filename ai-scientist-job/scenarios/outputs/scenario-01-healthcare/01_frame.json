@@ -1,0 +1,20 @@
+{
+  "question": "Referable DR (grade>=2) from a single fundus photo: REFER vs REASSURE",
+  "primary_metric": "Sensitivity for referable DR at a validation-fixed threshold",
+  "target_sensitivity": 0.9,
+  "secondary_metrics": [
+    "Specificity (overall & per camera)",
+    "ROC-AUC",
+    "Quadratic weighted kappa (5-grade)",
+    "Doctor hours saved / day"
+  ],
+  "baselines": [
+    "Refer-everyone (trivial)",
+    "Logistic regression on colour + quality features"
+  ],
+  "candidates": [
+    "Compact CNN",
+    "Vision Transformer (from scratch)"
+  ],
+  "rule": "No result counts until it beats a fair baseline on data the model has never seen."
+}

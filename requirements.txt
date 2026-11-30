@@ -21,3 +21,6 @@ httpx
 pytest
 fairlearn
 jupyterlab
+medmnist
+opencv-python-headless
+tabulate
