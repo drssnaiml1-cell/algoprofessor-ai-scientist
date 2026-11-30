@@ -1,7 +1,8 @@
-# The AI Scientist — What the Job Really Is (2026)
+# 🧠 AI Scientist Job Roles: what AI Scientists do, in 10 real-world scenarios
 
 A 34-slide deck on the AI Scientist role, built around 10 real-world job scenarios.
 
+- ▶️ **[Video walkthrough (YouTube)](https://www.youtube.com/watch?v=Rq41zXmrtfI)**
 - 📄 **[Slides (PDF)](AlgoProfessor_AI_Scientist_Job_2026.pdf)**
 - 📊 **[Slides (PowerPoint)](AlgoProfessor_AI_Scientist_Job_2026.pptx)**
 - 🧾 **[LaTeX source](source/AlgoProfessor_AI_Scientist_2026.tex)**
