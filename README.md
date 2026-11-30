@@ -20,7 +20,7 @@
 
 🎬 **[Course introduction deck (PDF, animated Beamer)](course-intro/AlgoProfessor_AI_Scientist_Course_Intro.pdf)** · [LaTeX source](course-intro/AlgoProfessor_AI_Scientist_Course_Intro.tex) — why this course matters, how it works, what you walk out with
 
-🧠 **[The AI Scientist job, in 10 real-world scenarios (PDF)](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pdf)** · [PowerPoint](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pptx) · [LaTeX source](ai-scientist-job/source/AlgoProfessor_AI_Scientist_2026.tex) — what AI Scientists actually do, day to day
+🧠 **AI Scientist Job Roles: what AI Scientists do, in 10 real-world scenarios** · [▶️ Video](https://www.youtube.com/watch?v=Rq41zXmrtfI) · [📄 PDF](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pdf) · [PowerPoint](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pptx) · [LaTeX source](ai-scientist-job/source/AlgoProfessor_AI_Scientist_2026.tex) — what AI Scientists actually do, day to day
 
 🎥 **[Live session recordings](#-live-session-recordings)** — watch every Sunday on YouTube · [All announcements](announcements/)
 
@@ -94,6 +94,7 @@ Every Sunday is recorded and published on the **DrSSN AIML** YouTube channel. Wa
 |---|---|---|---|
 | 29 Nov 2026 | 🟢 1 · [Data & ML Foundations](sunday-01-data-ml/) | Introduction class | [▶️ YouTube](https://www.youtube.com/watch?v=kdfLfYdNkvY&t=25s) |
 | 29 Nov 2026 | 🟢 1 · [Data & ML Foundations](sunday-01-data-ml/) | Live code session | [▶️ YouTube](https://www.youtube.com/watch?v=orAa60Yb-b0) |
+| 30 Nov 2026 | 🧠 [AI Scientist Job Roles](ai-scientist-job/) | What AI Scientists do, in 10 real-world scenarios · [📄 PDF](ai-scientist-job/AlgoProfessor_AI_Scientist_Job_2026.pdf) | [▶️ YouTube](https://www.youtube.com/watch?v=Rq41zXmrtfI) |
 
 ---
 
